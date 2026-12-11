@@ -1,5 +1,5 @@
 {% set name = "module-utilities" %}
-{% set version = "0.11.0" %}
+{% set version = "0.11.1" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/module_utilities-{{ version }}.tar.gz
-  sha256: 72ad7e0802fadcf8cce1affd431ff749046c2ea4f14a3eaeab2b1173c4e4ee78
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/module_utilities-{{ version }}.tar.gz
+  sha256: 540e61d1d1a3b5bb3b2f22a9f57efe0aee32a79012c525b284555de15628063f
 
 build:
   noarch: python
